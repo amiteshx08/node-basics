@@ -16,5 +16,5 @@ fs.mkdir("node-tutorial", (err) => {
 // fs.rmdir() will only work if the directory is empty
 
 
-/* We can use fs.readDie() to get an array of all the files inside a directory
+/* We can use fs.readDir() to get an array of all the files inside a directory
 and then run a for loop to delete all of them */
